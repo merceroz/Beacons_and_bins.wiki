@@ -105,7 +105,7 @@ With each sensor created as follows.
               sensor_bin_tomorrow: binary_sensor.bin_tomorrow_red
               sensor_bin_presence: binary_sensor.beacon_presence_red
 
-[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L140-169]]
+[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L140-L168]]
 
 State changes are triggered by
 1. The bin day tomorrow sensor
