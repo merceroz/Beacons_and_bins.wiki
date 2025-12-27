@@ -137,6 +137,7 @@ Use the blueprints as follows.  Here we pass in the beacon values from the secre
               precision: 0
 
 [[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/beacons.yaml#L97-L116]]
+
 [[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/beacons.yaml#L240-L248]]
 
 As outlined above, the intended approach is to set the beacon presence as home / on or away / off based on whether we’re receiving messages from the beacon.  To do this we’ll count the number of messages over a 5 minute period, and if the count falls below a predetermined value we’ll set the presence as away.
@@ -209,9 +210,7 @@ These are used as follows
               beacon_message_count_entity: sensor.beacon_message_count_red
           name: Beacon Presence Red
           unique_id: "9072755331310"
-
-[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/beacons.yaml#L117-L128]]
-
+      
       sensor:
         - platform: statistics
           name: "Beacon Message Count Red"
@@ -220,6 +219,8 @@ These are used as follows
           max_age:
             minutes: 5
           unique_id: "8320851621313"
+
+[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/beacons.yaml#L117-L128]]
 
 [[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/beacons.yaml#L273-L279]]
 
