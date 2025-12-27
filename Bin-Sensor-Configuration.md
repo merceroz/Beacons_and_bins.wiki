@@ -191,7 +191,7 @@ We also need to create the required aggregate sensors
                 Put Bin Out
                 {% endif %}
 
-[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L256-323]]
+[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L256-L323]]
 
 A large amount of testing was needed to get the logic correct.  And whilst you can walk the bins up and down the driveway to test the home assistant logic this gets pretty old, pretty fast.  A better approach is to mock out the calendar and beacon sensors and create one or more test bins.
 
@@ -245,9 +245,9 @@ A large amount of testing was needed to get the logic correct.  And whilst you c
               sensor_bin_tomorrow: input_boolean.bin_tomorrow_test234
               sensor_bin_presence: input_boolean.beacon_presence_test234
 
-[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L11-27]]
+[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L11-L27]]
 
-[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L82-110]]
+[[Link to code|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L82-L110]]
 
 We can add all of these to a dashboard and then walk through different scenarios by toggling the values of our mock sensors, updating the bin blueprint and other automation as we go until we get the expected behaviour.
 
