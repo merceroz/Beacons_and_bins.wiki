@@ -18,7 +18,7 @@ This then exposed some limitations with the outlined home assistant implementati
 * [[Home Assistant Prerequisites|Home Assistant Prerequisites]]
 * [[Home Assistant Approach|Home Assistant Approach]]
 * [[MQTT and Event Configuration|MQTT and Event Configuration]]
-* [[Beacon Configuration|Beacon Configuration]]
-* [[Bin Configuration|Bin Configuration]]
+* [[Beacon Sensor Configuration|Beacon Sensor Configuration]]
+* [[Bin Sensor Configuration|Bin Sensor Configuration]]
 * [[Automation and Alert Configuration|Automation and Alert Configuration]]
 
