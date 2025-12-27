@@ -14,11 +14,11 @@ So rather than using high or low signal strength to detect the location of the b
 
 This then exposed some limitations with the outlined home assistant implementation – some of which is mentioned in the article.  So I had to change the approach within home assistant.
 
-* [[Beacon Configuration|Beacon configuration]]
-* [[Home Assistant Prerequisites|Home Assistant Prerequisites]]
-* [[Home Assistant Approach|Home Assistant Approach]]
-* [[MQTT and Event Configuration|MQTT and Event Configuration]]
-* [[Beacon Sensor Configuration|Beacon Sensor Configuration]]
-* [[Bin Sensor Configuration|Bin Sensor Configuration]]
-* [[Automation and Alert Configuration|Automation and Alert Configuration]]
+* [[Beacon Configuration|1 Beacon configuration]]
+* [[Home Assistant Prerequisites|2 Home Assistant Prerequisites]]
+* [[Home Assistant Approach|3 Home Assistant Approach]]
+* [[MQTT and Event Configuration|4 MQTT and Event Configuration]]
+* [[Beacon Sensor Configuration|5 Beacon Sensor Configuration]]
+* [[Bin Sensor Configuration|6 Bin Sensor Configuration]]
+* [[Automation and Alert Configuration|7 Automation and Alert Configuration]]
 
