@@ -1,6 +1,6 @@
 With the beacon data now readily available in Home Assistant we can create a sensor for each bin.  Each bin sensor would take the bin cycle calendar sensor states and the states of the Bluetooth beacons, and allow us to track the state of the bin.
 
-I don’t outline the calendar and ‘bin tomorrow’ and ‘bin today’ sensor configuration here – I take the same approach as the original article.  You can also view it in the code repository shared at the start of the post.
+I don’t outline the calendar and ‘bin tomorrow’ and ‘bin today’ sensor configuration here – I take the same approach as the original article and the code is [[here|https://github.com/merceroz/Beacons_and_bins/blob/main/packages/bins.yaml#L29-L81]].
 
 The typical bin state cycle for the bin sensor will be:
 
